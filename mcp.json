@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "bitcoinwiki": {
+      "type": "http",
+      "url": "https://bitcoinwiki.org/mcp"
+    }
+  }
+}
