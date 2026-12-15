@@ -1,20 +1,22 @@
-[![BitcoinWiki — Cryptocurrency Encyclopedia. An open book beneath a golden Bitcoin symbol.](assets/bitcoinwiki.jpg)](https://bitcoinwiki.org/wiki/Main_Page)
+[![BitcoinWiki — Cryptocurrency and AI Encyclopedia](assets/bitcoinwiki-ai.jpg)](https://bitcoinwiki.org/wiki/Main_Page)
 
-# BitcoinWiki MCP server
+# BitcoinWiki MCP server for cryptocurrency and AI research
 
 [**Explore BitcoinWiki**](https://bitcoinwiki.org/wiki/Main_Page) · [Connect an AI assistant](#connect-an-ai-assistant) · [Read in six languages](#read-in-six-languages) · [Suggest a change](#suggest-a-change)
 
-[BitcoinWiki](https://bitcoinwiki.org/wiki/BitcoinWiki:About) is a multilingual encyclopedia of Bitcoin, blockchain technology and cryptocurrency. Follow the history of digital cash, learn how a network reaches consensus, or compare how different language editions explain the same idea.
+[BitcoinWiki](https://bitcoinwiki.org/wiki/BitcoinWiki:About) is a **Cryptocurrency and AI Encyclopedia** available in six languages. Explore the history of Bitcoin, compare blockchain consensus mechanisms and learn how artificial intelligence (AI) systems work. The collection is growing to include more articles on AI models, inference and autonomous agents.
 
 The **BitcoinWiki Model Context Protocol (MCP) server** lets AI assistants search the encyclopedia, read a specific article revision and propose corrections or new articles. You can connect without a BitcoinWiki account or API key. Editors review proposals before publication.
 
-## Explore the encyclopedia
+## Explore cryptocurrency and artificial intelligence
 
 | Start with a question | Read on BitcoinWiki |
 | --- | --- |
 | What led to the creation of Bitcoin? | [Bitcoin history](https://bitcoinwiki.org/wiki/Bitcoin_history) · [Satoshi Nakamoto](https://bitcoinwiki.org/wiki/Satoshi_Nakamoto) |
 | How do blocks form a shared record? | [Bitcoin](https://bitcoinwiki.org/wiki/Bitcoin) · [Blockchain](https://bitcoinwiki.org/wiki/Blockchain) |
 | How do networks agree on new blocks? | [Proof of work](https://bitcoinwiki.org/wiki/Proof-of-work) · [Proof of stake](https://bitcoinwiki.org/wiki/Proof-of-stake) |
+| What can an autonomous agent do on a blockchain? | [Autonomous agents](https://bitcoinwiki.org/wiki/Agent) |
+| How can a single API route requests to different AI model providers? | [Cheaper Inference](https://bitcoinwiki.org/wiki/Cheaper_Inference) |
 
 ## Connect an AI assistant
 
@@ -24,9 +26,11 @@ Copy this URL into a client that supports **Streamable HTTP**.
 https://bitcoinwiki.org/mcp
 ```
 
-Try this prompt once connected.
+Try either prompt once connected.
 
 > Find the Bitcoin article in English and German. Explain one difference in how the introductions describe Bitcoin. Link to the exact revision you read in each language.
+
+> Search BitcoinWiki for “Cheaper Inference”. Explain how a request reaches an AI model provider. Cite the exact revision and distinguish the article’s claims from your interpretation.
 
 <details>
 <summary><strong>Claude Code</strong></summary>
@@ -86,7 +90,7 @@ Choose an edition to browse or open its setup guide. Use the edition code in eve
 
 ## Suggest a change
 
-Found an outdated fact or a missing topic? Gather reliable public sources and check the current article first. The hosted server offers four contribution tools.
+Know a cryptocurrency or AI topic that needs better coverage? Check for an existing article and gather reliable public sources. For example, when proposing a change to an AI model’s capabilities, identify the model version and link to the dated documentation. The hosted server offers four contribution tools.
 
 | Tool | When to use it |
 | --- | --- |
