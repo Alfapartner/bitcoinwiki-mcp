@@ -2,6 +2,8 @@
 
 # BitcoinWiki MCP server for cryptocurrency and AI research
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-alfapartner-bitcoinwiki-mcp-cf7de397/badge.svg)](https://www.tensorblock.co/mcp/servers/github-alfapartner-bitcoinwiki-mcp-cf7de397)
+
 [**Explore BitcoinWiki**](https://bitcoinwiki.org/wiki/Main_Page) · [Connect an AI assistant](#connect-an-ai-assistant) · [Read in six languages](#read-in-six-languages) · [Suggest a change](#suggest-a-change)
 
 [BitcoinWiki](https://bitcoinwiki.org/wiki/BitcoinWiki:About) is a **Cryptocurrency and AI Encyclopedia** available in six languages. Explore the history of Bitcoin, compare blockchain consensus mechanisms and learn how artificial intelligence (AI) systems work. The collection is growing to include more articles on AI models, inference and autonomous agents.
